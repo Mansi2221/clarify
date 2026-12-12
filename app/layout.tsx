@@ -14,9 +14,28 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Clarify — AI Business Analyst Agent",
+  metadataBase: new URL("https://clarify-alpha.vercel.app"),
+  title: {
+    default: "Clarify — AI Business Analyst Agent",
+    template: "%s | Clarify",
+  },
   description:
     "Turn a project brief into requirements, traceability matrix, test cases, and a RACI register. Asks before assuming.",
+  openGraph: {
+    title: "Clarify — AI Business Analyst Agent",
+    description:
+      "Brief in, full BA artifact pack out. Requirements, RTM, test cases, RACI — no hallucinated details.",
+    url: "https://clarify-alpha.vercel.app",
+    siteName: "Clarify",
+    locale: "en_US",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Clarify — AI Business Analyst Agent",
+    description:
+      "Brief in, full BA artifact pack out. Requirements, RTM, test cases, RACI.",
+  },
 };
 
 export default function RootLayout({
